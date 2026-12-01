@@ -1,31 +1,33 @@
-Thanks for helping make GitHub safe for everyone.
+# Security Policy
 
-## Security
+## Scope
 
-GitHub takes the security of our software products and services seriously, including all of the open source code repositories managed through our GitHub organizations, such as [GitHub](https://github.com/GitHub).
+This policy applies to projects maintained under the GitHub account `@msdshopfinds12-spec`. Individual repositories may publish additional project-specific security guidance.
 
-Even though [open source repositories are outside of the scope of our bug bounty program](https://bounty.github.com/scope) and therefore not eligible for bounty rewards, we will ensure that your finding gets passed along to the appropriate maintainers for remediation.
+## Reporting a vulnerability
 
-## Reporting Security Issues
+**Do not disclose suspected vulnerabilities in public GitHub issues, discussions, pull requests, or social media.**
 
-If you believe you have found a security vulnerability in any GitHub-owned repository, please report it to us through coordinated disclosure.
+1. Open the affected repository on GitHub and select its **Security** tab.
+2. If **Report a vulnerability** (GitHub Private Vulnerability Reporting) is available, use it to submit the report privately.
+3. If private reporting is not available, contact the repository owner through the contact options on the GitHub profile. Ask for a private reporting channel before sending exploit details.
 
-**Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
+Include, where safe and applicable:
 
-Instead, please send an email to opensource-security[@]github.com.
+- Affected repository, branch, commit, version, and file paths.
+- Vulnerability type and realistic security impact.
+- Preconditions and a minimal reproduction.
+- Proof-of-concept details only through the private reporting channel.
+- Any suggested mitigation.
 
-Please include as much of the information listed below as you can to help us better understand and resolve the issue:
+Do not access, modify, delete, or exfiltrate data that does not belong to you. Stop testing if you encounter real user data or service disruption.
 
-  * The type of issue (e.g., buffer overflow, SQL injection, or cross-site scripting)
-  * Full paths of source file(s) related to the manifestation of the issue
-  * The location of the affected source code (tag/branch/commit or direct URL)
-  * Any special configuration required to reproduce the issue
-  * Step-by-step instructions to reproduce the issue
-  * Proof-of-concept or exploit code (if possible)
-  * Impact of the issue, including how an attacker might exploit the issue
+## Response and disclosure
 
-This information will help us triage your report more quickly.
+Reports will be reviewed and prioritized according to severity, exploitability, affected assets, and available evidence. Please allow maintainers reasonable time to investigate and coordinate a fix before public disclosure.
 
-## Policy
+A report is not confirmation that a vulnerability exists. Maintainers will communicate whether the finding is reproducible, accepted, fixed, or closed with an explanation where practical.
 
-See [GitHub's Safe Harbor Policy](https://docs.github.com/en/site-policy/security-policies/github-bug-bounty-program-legal-safe-harbor)
+## Repository-specific policy
+
+If a repository contains its own `SECURITY.md`, follow that repository's instructions. This account-level file is a default, not a substitute for project-specific security requirements.

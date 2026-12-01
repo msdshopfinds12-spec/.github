@@ -1,30 +1,39 @@
-## Contributing
+# Contributing
 
-Hi there! We're thrilled that you'd like to contribute to this project. Your help is essential for keeping it great.
+Thank you for considering a contribution to a project maintained by `@msdshopfinds12-spec`.
 
-Contributions to this project are [released](https://help.github.com/articles/github-terms-of-service/#6-contributions-under-repository-license) to the public under the project's open source license.
+Each repository may have its own language, tooling, architecture, and acceptance criteria. Check the target repository's README, existing tests, and contribution notes before making changes.
 
-Please note that this project is released with a Contributor Code of Conduct. By participating in this project you agree to abide by its terms.
+## Before opening a pull request
 
-## Submitting a pull request
+1. Check existing issues and pull requests to avoid duplicating work.
+2. Keep changes focused and explain the problem they solve.
+3. Follow the repository's existing conventions; do not introduce unrelated formatting or dependency changes.
+4. Add or update tests when behavior changes.
+5. Run the checks documented by that repository. Do not claim a test passed unless it was actually run and its result was observed.
+6. Never include credentials, tokens, private keys, personal data, or production secrets in commits, logs, screenshots, or test fixtures.
 
-0. Fork and clone the repository
-0. Configure and install the dependencies: `script/bootstrap`
-0. Make sure the tests pass on your machine: `script/cibuild`
-0. Create a new branch: `git checkout -b my-branch-name`
-0. Make your change, add tests, and make sure the tests still pass
-0. Push to your fork and submit a pull request
-0. Pat your self on the back and wait for your pull request to be reviewed and merged.
+## Pull request process
 
-Here are a few things you can do that will increase the likelihood of your pull request being accepted:
+1. Create a descriptive branch from the appropriate base branch.
+2. Make the smallest reviewable change that addresses the issue.
+3. Include a clear summary, rationale, affected paths, verification performed, and known limitations.
+4. Link related issues and identify any migration, compatibility, security, or operational impact.
+5. Request review and respond to feedback.
+6. Wait for explicit maintainer approval and required checks before merge.
 
-- Follow standards for style and code quality.
-- Write tests.
-- Keep your change as focused as possible. If there are multiple changes you would like to make that are not dependent upon each other, consider submitting them as separate pull requests.
-- Write a [good commit message](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
+Pull requests are reviewed individually. Opening a pull request or receiving a passing automated check does not guarantee approval or authorize deployment.
 
-## Resources
+## Security-sensitive changes
 
-- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
-- [Using Pull Requests](https://help.github.com/articles/about-pull-requests/)
-- [GitHub Help](https://help.github.com)
+Do not report vulnerabilities through public issues or pull requests. Follow [SECURITY.md](SECURITY.md) and use a private reporting channel.
+
+Changes involving permissions, secrets, authentication, authorization, data retention, licensing, billing, deployment, or destructive operations require explicit maintainer review.
+
+## Licensing
+
+Do not assume that all repositories use the same license. Contributions are governed by the license and notices in the specific target repository. If a repository has no license, do not infer permission to reuse or redistribute its contents; ask the maintainer for clarification.
+
+## Respectful collaboration
+
+All contributors are expected to follow the repository's [Code of Conduct](CODE_OF_CONDUCT.md).
